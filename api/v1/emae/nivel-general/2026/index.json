@@ -120,6 +120,21 @@
         "indice": 154.319967,
         "mensual": 0.015554
       }
+    },
+    {
+      "periodo": "2026-09",
+      "original": {
+        "indice": 149.883606,
+        "interanual": -1.199983
+      },
+      "desestacionalizada": {
+        "indice": 152.174023,
+        "mensual": 1.076153
+      },
+      "tendencia_ciclo": {
+        "indice": 153.508582,
+        "mensual": -0.019019
+      }
     }
   ]
 }

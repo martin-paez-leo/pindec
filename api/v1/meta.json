@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-19T18:51:19+00:00",
+  "actualizado": "2026-11-24T18:52:16+00:00",
   "indicadores": {
     "ipc": {
       "fuente": "INDEC - Índice de Precios al Consumidor",
@@ -17,10 +17,10 @@
     },
     "emae": {
       "fuente": "INDEC - Estimador Mensual de Actividad Económica (EMAE)",
-      "periodo": "2026-08",
+      "periodo": "2026-09",
       "primer_anio": 2004,
       "ultimo_anio": 2026,
-      "actualizado": "2026-10-21T19:02:33+00:00"
+      "actualizado": "2026-11-24T18:52:16+00:00"
     },
     "ica": {
       "fuente": "INDEC - Intercambio Comercial Argentino (Balanza Comercial)",
