@@ -64,6 +64,12 @@
           "indice": 12882.1531,
           "mensual": 2.3,
           "interanual": 33.0
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 13091.1246,
+          "mensual": 1.6,
+          "interanual": 31.4
         }
       ]
     },
@@ -130,6 +136,12 @@
           "indice": 13794.9509,
           "mensual": 2.6,
           "interanual": 34.6
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 13729.2699,
+          "mensual": -0.5,
+          "interanual": 29.6
         }
       ]
     },
@@ -196,6 +208,12 @@
           "indice": 8227.8116,
           "mensual": 0.4,
           "interanual": 20.4
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 8296.5309,
+          "mensual": 0.8,
+          "interanual": 19.7
         }
       ]
     },
@@ -262,6 +280,12 @@
           "indice": 7985.1193,
           "mensual": 0.7,
           "interanual": 13.6
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 8078.8337,
+          "mensual": 1.2,
+          "interanual": 14.3
         }
       ]
     },
@@ -328,6 +352,12 @@
           "indice": 16937.8939,
           "mensual": 6.6,
           "interanual": 52.1
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 18118.5497,
+          "mensual": 7.0,
+          "interanual": 55.4
         }
       ]
     },
@@ -394,6 +424,12 @@
           "indice": 10027.7923,
           "mensual": 1.0,
           "interanual": 21.7
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 10344.8525,
+          "mensual": 3.2,
+          "interanual": 24.2
         }
       ]
     },
@@ -460,6 +496,12 @@
           "indice": 15165.4237,
           "mensual": 1.9,
           "interanual": 31.2
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 15454.9616,
+          "mensual": 1.9,
+          "interanual": 30.8
         }
       ]
     },
@@ -526,6 +568,12 @@
           "indice": 14458.1422,
           "mensual": 1.6,
           "interanual": 39.4
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 14533.0278,
+          "mensual": 0.5,
+          "interanual": 34.0
         }
       ]
     },
@@ -592,6 +640,12 @@
           "indice": 10753.6032,
           "mensual": 1.6,
           "interanual": 33.7
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 10951.8953,
+          "mensual": 1.8,
+          "interanual": 33.0
         }
       ]
     },
@@ -658,6 +712,12 @@
           "indice": 10761.4138,
           "mensual": 2.0,
           "interanual": 29.6
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 11139.0613,
+          "mensual": 3.5,
+          "interanual": 31.9
         }
       ]
     },
@@ -724,6 +784,12 @@
           "indice": 10124.8449,
           "mensual": 1.8,
           "interanual": 37.1
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 10358.8209,
+          "mensual": 2.3,
+          "interanual": 38.0
         }
       ]
     },
@@ -790,6 +856,12 @@
           "indice": 15825.4365,
           "mensual": 0.5,
           "interanual": 28.6
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 16074.6535,
+          "mensual": 1.6,
+          "interanual": 28.4
         }
       ]
     },
@@ -856,6 +928,12 @@
           "indice": 12326.5671,
           "mensual": 1.7,
           "interanual": 30.3
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 12507.3145,
+          "mensual": 1.5,
+          "interanual": 29.0
         }
       ]
     }

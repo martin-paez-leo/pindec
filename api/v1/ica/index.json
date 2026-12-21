@@ -7146,6 +7146,22 @@
           "var_interanual_acumulada": -2.903882
         },
         "saldo": 3393.560892
+      },
+      {
+        "periodo": "2026-11",
+        "exportaciones": {
+          "mensual": 9201.859576,
+          "acumulado": 96586.480762,
+          "var_interanual_mensual": 13.145992,
+          "var_interanual_acumulada": 21.29593
+        },
+        "importaciones": {
+          "mensual": 5943.012916,
+          "acumulado": 68710.104807,
+          "var_interanual_mensual": 6.163289,
+          "var_interanual_acumulada": -2.171431
+        },
+        "saldo": 3258.84666
       }
     ]
   }

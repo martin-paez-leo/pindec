@@ -64,6 +64,12 @@
           "indice": 12364.5539,
           "mensual": 1.7,
           "interanual": 29.0
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 12442.0707,
+          "mensual": 0.6,
+          "interanual": 26.7
         }
       ]
     },
@@ -130,6 +136,12 @@
           "indice": 14163.7855,
           "mensual": 3.6,
           "interanual": 42.4
+        },
+        {
+          "periodo": "2026-11",
+          "indice": 14698.2531,
+          "mensual": 3.8,
+          "interanual": 42.5
         }
       ]
     }
